@@ -10,9 +10,6 @@
   </a>
 </p>
 
-```                         
-```
-
 <br>
 
 # GitHub Stats 
